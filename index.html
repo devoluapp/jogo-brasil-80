@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>A última ficha</title>
+<meta name="claude:search" content="A última ficha: jogo nostálgico brasileiro sobre os anos 80. A pessoa abre uma caixa de sapato, revive um dia de infância em sete minijogos (antena da TV, mercado, futebol de rua, pipa, fita cassete, brinquedo de luzes e noite sem luz) e gasta as fichas numa ligação de orelhão para casa. Ilustrações em guache, tons quentes de foto antiga. Retro memory game, 1980s Brazil, minigames.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Um dia da sua infância nos anos 80, sete fichas de orelhão e uma ligação pra casa.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Asap:wght@400;600;700&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+<div id="fundo" aria-hidden="true"></div>
+<header id="hud" hidden>
+  <p id="hora"></p>
+  <button id="bCaixa" type="button">Caixa</button>
+  <button id="bSom" type="button" aria-pressed="true">Som ligado</button>
+  <p id="fichas" aria-live="polite"></p>
+</header>
+<main id="tela"><p class="espera">Abrindo a caixa de sapato…</p></main>
+<div id="leitor" class="sr" aria-live="polite"></div>
+<script src="dados.js"></script>
+<script src="som.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>
